@@ -1,4 +1,4 @@
-## Julio León, PhD
+## Julio Leon, PhD
 
 I am a molecular, genomics, and computational neuroscientist at the Institute for Neurodegenerative Diseases, University of California, San Francisco. I study why specific brain regions and cell types are selectively vulnerable in aging and neurodegeneration, combining spatial transcriptomics, single-nucleus genomics, and spatial metabolomics in human postmortem brain and humanized mouse models.
 
